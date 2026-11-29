@@ -18,17 +18,20 @@ Here are some ideas to get you started:
 &nbsp;
 <h3 align="left">🚀 About Me:</h3>
 
-- 🔭 Currently working on a project using **Playwright**
-- 💬 Open to questions and thoughts about **web development**
-
-- 💡 I like to **learn new technologies**
-
-- ⚡ Fun fact: **I like chess**
+- 🔭 Currently working on projects involving **Python and C++**
+  
+- 💬 Interested in **automation and robotics**
+  
+- 🚀 Passionate about **rocket science and aerospace engineering**
+  
+- 💡 I enjoy **learning new technologies**
+  
+- ⚡ Fun fact: **I'm a chess enthusiast**
 
 <h3 align="left">🛠 Skills:</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,ts,nodejs,cypress,postman,php,mysql,py,git,vscode,windows,linux,ubuntu,notion,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,python,js,ts,php,html,css,mysql,bootstrap,tailwind,nodejs,cypress,postman,ros,docker,git,latex,matlab,vscode,linux,arch,ubuntu,kali,windows)](https://skillicons.dev)
 
 <h3 align="left">📚 Want to learn:</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=react,kali,selenium)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=rust,neovim)](https://skillicons.dev)
