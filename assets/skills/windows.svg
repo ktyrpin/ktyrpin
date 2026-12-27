@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="81" height="30" viewBox="0 0 81 30" role="img" aria-label="Windows">
-  <rect width="79" height="26" rx="5" fill="#161b22" />
+  <rect x=".5" y=".5" width="78" height="25" rx="5" fill="#09090b" stroke="#25252b" />
   <circle cx="11" cy="13" r="3" fill="#52b8fa" />
-  <text x="20" y="17" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#d1d7de">Windows</text>
+  <text x="20" y="17" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#e4e4e7">Windows</text>
 </svg>

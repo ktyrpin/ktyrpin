@@ -9,22 +9,17 @@
 
 ## 🛠 Skills
 
-**Programming Languages**
+**Programming Languages**  
+![C++](assets/skills/cpp.svg?v=3) ![Python](assets/skills/python.svg?v=3) ![JavaScript](assets/skills/javascript.svg?v=3) ![TypeScript](assets/skills/typescript.svg?v=3) ![PHP](assets/skills/php.svg?v=3)
 
-![C++](assets/skills/cpp.svg) ![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![PHP](assets/skills/php.svg)
+**Robotics & Engineering**  
+![ROS 2](assets/skills/ros-2.svg?v=3) ![KiCad](assets/skills/kicad.svg?v=3) ![MATLAB](assets/skills/matlab.svg?v=3) ![CMake](assets/skills/cmake.svg?v=3)
 
-**Robotics & Engineering**
+**Testing & DevOps**  
+![Playwright](assets/skills/playwright.svg?v=3) ![Cypress](assets/skills/cypress.svg?v=3) ![Postman](assets/skills/postman.svg?v=3) ![Docker](assets/skills/docker.svg?v=3) ![Git](assets/skills/git.svg?v=3) ![GitHub Actions](assets/skills/github-actions.svg?v=3)
 
-![ROS 2](assets/skills/ros-2.svg) ![KiCad](assets/skills/kicad.svg) ![MATLAB](assets/skills/matlab.svg) ![CMake](assets/skills/cmake.svg)
+**Web Development**  
+![HTML](assets/skills/html.svg?v=3) ![CSS](assets/skills/css.svg?v=3) ![MySQL](assets/skills/mysql.svg?v=3) ![Bootstrap](assets/skills/bootstrap.svg?v=3) ![Tailwind CSS](assets/skills/tailwind-css.svg?v=3) ![Node.js](assets/skills/nodejs.svg?v=3)
 
-**Testing & DevOps**
-
-![Playwright](assets/skills/playwright.svg) ![Cypress](assets/skills/cypress.svg) ![Postman](assets/skills/postman.svg) ![Docker](assets/skills/docker.svg) ![Git](assets/skills/git.svg) ![GitHub Actions](assets/skills/github-actions.svg)
-
-**Web Development**
-
-![HTML](assets/skills/html.svg) ![CSS](assets/skills/css.svg) ![MySQL](assets/skills/mysql.svg) ![Bootstrap](assets/skills/bootstrap.svg) ![Tailwind CSS](assets/skills/tailwind-css.svg) ![Node.js](assets/skills/nodejs.svg)
-
-**Operating Systems & Tools**
-
-![Linux](assets/skills/linux.svg) ![Arch Linux](assets/skills/arch-linux.svg) ![Ubuntu](assets/skills/ubuntu.svg) ![Kali Linux](assets/skills/kali-linux.svg) ![Windows](assets/skills/windows.svg) ![Bash](assets/skills/bash.svg) ![VS Code](assets/skills/vs-code.svg) ![LaTeX](assets/skills/latex.svg)
+**Operating Systems & Tools**  
+![Linux](assets/skills/linux.svg?v=3) ![Arch Linux](assets/skills/arch-linux.svg?v=3) ![Ubuntu](assets/skills/ubuntu.svg?v=3) ![Kali Linux](assets/skills/kali-linux.svg?v=3) ![Windows](assets/skills/windows.svg?v=3) ![Bash](assets/skills/bash.svg?v=3) ![VS Code](assets/skills/vs-code.svg?v=3) ![LaTeX](assets/skills/latex.svg?v=3)
