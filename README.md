@@ -10,16 +10,12 @@
 ## 🛠 Skills
 
 **Programming Languages**  
-![C++](assets/skills-aligned/cpp.svg) ![Python](assets/skills-aligned/python.svg) ![JavaScript](assets/skills-aligned/javascript.svg) ![TypeScript](assets/skills-aligned/typescript.svg) ![PHP](assets/skills-aligned/php.svg)
-
+![C++](assets/skills-compact/cpp.svg) ![Python](assets/skills-compact/python.svg) ![JavaScript](assets/skills-compact/javascript.svg) ![TypeScript](assets/skills-compact/typescript.svg) ![PHP](assets/skills-compact/php.svg)  
 **Robotics & Engineering**  
-![ROS 2](assets/skills-aligned/ros-2.svg) ![KiCad](assets/skills-aligned/kicad.svg) ![MATLAB](assets/skills-aligned/matlab.svg) ![CMake](assets/skills-aligned/cmake.svg)
-
+![ROS 2](assets/skills-compact/ros-2.svg) ![KiCad](assets/skills-compact/kicad.svg) ![MATLAB](assets/skills-compact/matlab.svg) ![CMake](assets/skills-compact/cmake.svg)  
 **Testing & DevOps**  
-![Playwright](assets/skills-aligned/playwright.svg) ![Cypress](assets/skills-aligned/cypress.svg) ![Postman](assets/skills-aligned/postman.svg) ![Docker](assets/skills-aligned/docker.svg) ![Git](assets/skills-aligned/git.svg) ![GitHub Actions](assets/skills-aligned/github-actions.svg)
-
+![Playwright](assets/skills-compact/playwright.svg) ![Cypress](assets/skills-compact/cypress.svg) ![Postman](assets/skills-compact/postman.svg) ![Docker](assets/skills-compact/docker.svg) ![Git](assets/skills-compact/git.svg) ![GitHub Actions](assets/skills-compact/github-actions.svg)  
 **Web Development**  
-![HTML](assets/skills-aligned/html.svg) ![CSS](assets/skills-aligned/css.svg) ![MySQL](assets/skills-aligned/mysql.svg) ![Bootstrap](assets/skills-aligned/bootstrap.svg) ![Tailwind CSS](assets/skills-aligned/tailwind-css.svg) ![Node.js](assets/skills-aligned/nodejs.svg)
-
+![HTML](assets/skills-compact/html.svg) ![CSS](assets/skills-compact/css.svg) ![MySQL](assets/skills-compact/mysql.svg) ![Bootstrap](assets/skills-compact/bootstrap.svg) ![Tailwind CSS](assets/skills-compact/tailwind-css.svg) ![Node.js](assets/skills-compact/nodejs.svg)  
 **Operating Systems & Tools**  
-![Linux](assets/skills-aligned/linux.svg) ![Arch Linux](assets/skills-aligned/arch-linux.svg) ![Ubuntu](assets/skills-aligned/ubuntu.svg) ![Kali Linux](assets/skills-aligned/kali-linux.svg) ![Windows](assets/skills-aligned/windows.svg) ![Bash](assets/skills-aligned/bash.svg) ![VS Code](assets/skills-aligned/vs-code.svg) ![LaTeX](assets/skills-aligned/latex.svg)
+![Linux](assets/skills-compact/linux.svg) ![Arch Linux](assets/skills-compact/arch-linux.svg) ![Ubuntu](assets/skills-compact/ubuntu.svg) ![Kali Linux](assets/skills-compact/kali-linux.svg) ![Windows](assets/skills-compact/windows.svg) ![Bash](assets/skills-compact/bash.svg) ![VS Code](assets/skills-compact/vs-code.svg) ![LaTeX](assets/skills-compact/latex.svg)
