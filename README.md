@@ -10,16 +10,16 @@
 ## 🛠 Skills
 
 **Programming Languages**  
-![C++](assets/skills-black/cpp.svg) ![Python](assets/skills-black/python.svg) ![JavaScript](assets/skills-black/javascript.svg) ![TypeScript](assets/skills-black/typescript.svg) ![PHP](assets/skills-black/php.svg)
+![C++](assets/skills-aligned/cpp.svg) ![Python](assets/skills-aligned/python.svg) ![JavaScript](assets/skills-aligned/javascript.svg) ![TypeScript](assets/skills-aligned/typescript.svg) ![PHP](assets/skills-aligned/php.svg)
 
 **Robotics & Engineering**  
-![ROS 2](assets/skills-black/ros-2.svg) ![KiCad](assets/skills-black/kicad.svg) ![MATLAB](assets/skills-black/matlab.svg) ![CMake](assets/skills-black/cmake.svg)
+![ROS 2](assets/skills-aligned/ros-2.svg) ![KiCad](assets/skills-aligned/kicad.svg) ![MATLAB](assets/skills-aligned/matlab.svg) ![CMake](assets/skills-aligned/cmake.svg)
 
 **Testing & DevOps**  
-![Playwright](assets/skills-black/playwright.svg) ![Cypress](assets/skills-black/cypress.svg) ![Postman](assets/skills-black/postman.svg) ![Docker](assets/skills-black/docker.svg) ![Git](assets/skills-black/git.svg) ![GitHub Actions](assets/skills-black/github-actions.svg)
+![Playwright](assets/skills-aligned/playwright.svg) ![Cypress](assets/skills-aligned/cypress.svg) ![Postman](assets/skills-aligned/postman.svg) ![Docker](assets/skills-aligned/docker.svg) ![Git](assets/skills-aligned/git.svg) ![GitHub Actions](assets/skills-aligned/github-actions.svg)
 
 **Web Development**  
-![HTML](assets/skills-black/html.svg) ![CSS](assets/skills-black/css.svg) ![MySQL](assets/skills-black/mysql.svg) ![Bootstrap](assets/skills-black/bootstrap.svg) ![Tailwind CSS](assets/skills-black/tailwind-css.svg) ![Node.js](assets/skills-black/nodejs.svg)
+![HTML](assets/skills-aligned/html.svg) ![CSS](assets/skills-aligned/css.svg) ![MySQL](assets/skills-aligned/mysql.svg) ![Bootstrap](assets/skills-aligned/bootstrap.svg) ![Tailwind CSS](assets/skills-aligned/tailwind-css.svg) ![Node.js](assets/skills-aligned/nodejs.svg)
 
 **Operating Systems & Tools**  
-![Linux](assets/skills-black/linux.svg) ![Arch Linux](assets/skills-black/arch-linux.svg) ![Ubuntu](assets/skills-black/ubuntu.svg) ![Kali Linux](assets/skills-black/kali-linux.svg) ![Windows](assets/skills-black/windows.svg) ![Bash](assets/skills-black/bash.svg) ![VS Code](assets/skills-black/vs-code.svg) ![LaTeX](assets/skills-black/latex.svg)
+![Linux](assets/skills-aligned/linux.svg) ![Arch Linux](assets/skills-aligned/arch-linux.svg) ![Ubuntu](assets/skills-aligned/ubuntu.svg) ![Kali Linux](assets/skills-aligned/kali-linux.svg) ![Windows](assets/skills-aligned/windows.svg) ![Bash](assets/skills-aligned/bash.svg) ![VS Code](assets/skills-aligned/vs-code.svg) ![LaTeX](assets/skills-aligned/latex.svg)
